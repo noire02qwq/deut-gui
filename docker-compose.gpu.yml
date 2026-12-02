@@ -1,0 +1,7 @@
+# GPU 变体：docker compose -f docker-compose.yml -f docker-compose.gpu.yml up --build
+services:
+  inference:
+    build:
+      args:
+        DEVICE: cuda
+    gpus: all

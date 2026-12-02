@@ -1,0 +1,13 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "duet-gui-desktop",
+  "outputfilename": "DuET-GUI",
+  "frontend:install": "npm --prefix ../frontend install",
+  "frontend:build": "powershell -NoProfile -ExecutionPolicy Bypass -File E:/duet-gui/desktop/scripts/copy-frontend.ps1",
+  "frontend:dev:watcher": "npm --prefix ../frontend run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "duet-gui",
+    "email": "duet-gui@local"
+  }
+}
